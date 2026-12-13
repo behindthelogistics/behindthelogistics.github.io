@@ -13,7 +13,7 @@ Behind the Logistics explains how shipping, ports and supply chains shape prices
 
 - [YouTube](https://www.youtube.com/@behindthelogistics)
 - [Instagram](https://www.instagram.com/behindthelogistics/)
-- [Telegram](https://t.me/behindthelogistics)
+- [TikTok](https://www.tiktok.com/@behindthelogistics)
 
 ## Contact
 
